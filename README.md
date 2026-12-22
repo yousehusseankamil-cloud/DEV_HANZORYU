@@ -2,11 +2,25 @@
 
 I enjoy building things, exploring technology, and turning ideas into real projects.
 
-<br /><a href="https://yousefhussean.pages.dev">
-  <img src="https://img.shields.io/badge/Portfolio-00D9C0?style=for-the-badge&logo=googlechrome&logoColor=black" />
+<br /><br />
+
+<a href="https://yousefhussean.pages.dev">
+  <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=00D9C0" />
 </a>
 <a href="https://github.com/yousehusseankamil-cloud">
-  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+</a>
+<a href="https://www.facebook.com/Y0USEFHUSSEAN?mibextid=rS40aB7S9Ucbxw6v">
+  <img src="https://img.shields.io/badge/Facebook-111111?style=for-the-badge&logo=facebook&logoColor=1877F2" />
+</a>
+<a href="https://www.instagram.com/yousef_hussean">
+  <img src="https://img.shields.io/badge/Instagram-111111?style=for-the-badge&logo=instagram&logoColor=E4405F" />
+</a>
+<a href="https://t.me/AN0NYM0US30">
+  <img src="https://img.shields.io/badge/Telegram-111111?style=for-the-badge&logo=telegram&logoColor=26A5E4" />
+</a>
+<a href="https://discord.gg/ZdRbcA4J">
+  <img src="https://img.shields.io/badge/Discord-111111?style=for-the-badge&logo=discord&logoColor=5865F2" />
 </a><br /><br />
 
 <img src="https://komarev.com/ghpvc/?username=yousehusseankamil-cloud&style=for-the-badge&color=00D9C0&label=PROFILE+VIEWS" /></div>---
@@ -70,10 +84,10 @@ My Coding Cycle
 Let's Connect
 
 <div align="center"><a href="https://github.com/yousehusseankamil-cloud">
-  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=FFFFFF" />
 </a>
 <a href="https://yousefhussean.pages.dev">
-  <img src="https://img.shields.io/badge/Portfolio-00D9C0?style=for-the-badge&logo=googlechrome&logoColor=black" />
+  <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=00D9C0" />
 </a>
 <a href="https://www.facebook.com/Y0USEFHUSSEAN?mibextid=rS40aB7S9Ucbxw6v">
   <img src="https://img.shields.io/badge/Facebook-111111?style=for-the-badge&logo=facebook&logoColor=1877F2" />
