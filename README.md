@@ -1,28 +1,26 @@
-<div align="center"><img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="75%" alt="Anime Lofi Animation"/><br/>DEV_HANZORYU
+<div align="center"><img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" width="75%" alt="Hello Coders"/><br />DEV_HANZORYU
 
 ⚡ Developer | Creative Thinker | Tech Explorer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Turning+Ideas+Into+Reality;Building+Projects+That+Matter;Learning+Something+New+Every+Day;Code.+Create.+Improve." alt="Typing SVG"/><br/><a href="https://yousefhussean.pages.dev">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Turning+Ideas+Into+Reality;Building+Projects+That+Matter;Learning+Something+New+Every+Day;Code.+Create.+Improve." alt="Typing Animation"/><br /><a href="https://yousefhussean.pages.dev">
 <img src="https://img.shields.io/badge/MY_PORTFOLIO-Visit_Website-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a><a href="https://github.com/yousehusseankamil-cloud">
 <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a><br/><br/>
+</a><br /><br />
 
 <img src="https://komarev.com/ghpvc/?username=yousehusseankamil-cloud&style=for-the-badge&color=00C7B7&label=PROFILE+VIEWS"/></div>---
 
-🌀 About Me
+👨‍💻 About Me
 
-<div align="center">
-<img align="right" width="190" src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Developer Working"/>
-</div>Hey! I'm DEV_HANZORYU 👋
+<div align="center"><img align="right" width="180" src="https://media.giphy.com/media/DGsDLr9nyz2LkVgKFs/giphy.gif" alt="Gojo Satoru"/></div>Hey! I'm DEV_HANZORYU 👋
 
-I'm a developer who enjoys transforming ideas into real applications and exploring the world of technology.
+I'm a developer interested in software development, application building, and exploring new technologies.
 
-I believe every great project starts with a simple idea, curiosity, and the willingness to keep learning.
+I enjoy turning ideas into practical projects, experimenting with different concepts, and continuously improving my skills.
 
 - 💻 Interested in software and application development.
-- 🚀 Building personal projects and experimenting with new concepts.
-- 🧠 Always learning and improving my development skills.
+- 🚀 Building personal projects and exploring new ideas.
+- 🧠 Always learning and improving.
 - 🎨 Interested in modern UI/UX and creative interfaces.
 - 🐧 Exploring Linux and open-source technologies.
 - 👁️ Exploring OpenCV and computer vision.
@@ -32,22 +30,15 @@ I believe every great project starts with a simple idea, curiosity, and the will
 
 ⚔️ Anime Universe
 
-<div align="center"><img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="85%" alt="Anime Cyber Coding GIF"/>Code Like a Shinobi. Think Like a Strategist.
+<div align="center"><img src="https://media.giphy.com/media/DGsDLr9nyz2LkVgKFs/giphy.gif" width="80%" alt="Gojo Satoru Anime GIF"/>"Throughout Heaven and Earth, I Alone Am the Honored One."
 
-Every challenge is another level to conquer.
+JUJUTSU KAISEN | GOJO SATORU
 
-<br/>My Interests
-
-<img src="https://img.shields.io/badge/ANIME-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/GAMING-00C7B7?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/TECHNOLOGY-007ACC?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/CREATIVITY-FF6B35?style=for-the-badge"/><br/><br/>
-
-Stay focused. Keep evolving. Never give up.
+<br />Anime • Gaming • Technology • Creativity
 
 </div>---
 
-🛠️ Tech Stack
+🛠️ Skills & Technologies
 
 💻 Programming Languages
 
@@ -78,7 +69,7 @@ Stay focused. Keep evolving. Never give up.
 
 📊 GitHub Statistics
 
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=yousehusseankamil-cloud&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yousehusseankamil-cloud&layout=compact&theme=tokyonight&hide_border=true"/><br/><br/>
+<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=yousehusseankamil-cloud&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yousehusseankamil-cloud&layout=compact&theme=tokyonight&hide_border=true"/><br /><br />
 
 <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=yousehusseankamil-cloud&theme=tokyonight&hide_border=true"/></div>---
 
@@ -94,9 +85,9 @@ Stay focused. Keep evolving. Never give up.
 <img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a><a href="https://github.com/yousehusseankamil-cloud">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a><br/><br/>
+</a><br /><br />
 
-Thanks for visiting my profile! 👋
+Thanks for visiting my profile!
 
 Keep Creating. Keep Exploring. Keep Evolving.
 
