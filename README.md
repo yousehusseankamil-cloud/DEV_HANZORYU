@@ -1,6 +1,4 @@
-DEV_HANZORYU
-
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00D9C0&center=true&vCenter=true&width=600&lines=DEV_HANZORYU;Developer+%7C+Tech+Enthusiast;Building+Ideas+Into+Reality" alt="Typing SVG" /><br />Developer | Technology Enthusiast | Creative Thinker
+<div align="center"><img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" width="380" alt="Developer working at computer" /><br /><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&pause=1000&color=00D9C0&center=true&vCenter=true&width=700&lines=DEV_HANZORYU;Developer+%7C+Tech+Enthusiast;Building+Ideas+Into+Reality" alt="DEV_HANZORYU" /><br />Developer | Technology Enthusiast | Creative Thinker
 
 I enjoy building things, exploring technology, and turning ideas into real projects.
 
@@ -15,9 +13,7 @@ I enjoy building things, exploring technology, and turning ideas into real proje
 
 About Me
 
-<div align="center">
-  <img align="right" width="260" src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" />
-</div>Hey! I'm DEV_HANZORYU.
+Hey! I'm DEV_HANZORYU.
 
 I'm a developer who enjoys learning, experimenting, and creating digital experiences.
 
@@ -27,11 +23,11 @@ I'm a developer who enjoys learning, experimenting, and creating digital experie
 - Always learning something new.
 - Focused on improving my skills step by step.
 
-<br clear="right"/>---
+---
 
 Anime Universe
 
-<div align="center"><img src="https://media.giphy.com/media/DGsDLr9nyz2LkVgKFs/giphy.gif" width="320" alt="Gojo Satoru" />GOJO SATORU
+<div align="center"><img src="https://media.giphy.com/media/DGsDLr9nyz2LkVgKFs/giphy.gif" width="420" alt="Gojo Satoru" /><br />GOJO SATORU
 
 Jujutsu Kaisen
 
@@ -41,7 +37,7 @@ Jujutsu Kaisen
 
 My Coding Assistant
 
-<div align="center"><img src="https://media1.tenor.com/m/seYQVTk-QNsAAAAd/cat-typing.gif" width="220" alt="Cat typing on a keyboard" /><br />My little assistant is busy writing code...
+<div align="center"><img src="https://media1.tenor.com/m/seYQVTk-QNsAAAAd/cat-typing.gif" width="300" alt="Cat typing on a keyboard" /><br />My little assistant is busy writing code...
 
 </div>---
 
