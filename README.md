@@ -1,22 +1,22 @@
-<div align="center"><img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" width="75%" alt="Hello Coders"/><br />DEV_HANZORYU
+<div align="center"><img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" width="65%" alt="Developer Working Animation"/><br/>DEV_HANZORYU
 
 ⚡ Developer | Creative Thinker | Tech Explorer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Turning+Ideas+Into+Reality;Building+Projects+That+Matter;Learning+Something+New+Every+Day;Code.+Create.+Improve." alt="Typing Animation"/><br /><a href="https://yousefhussean.pages.dev">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=00D9FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+digital+world;Turning+Ideas+Into+Reality;Building+Something+Different;Code.+Create.+Improve.;Never+Stop+Learning." alt="Animated Typing"/><br/><a href="https://yousefhussean.pages.dev">
 <img src="https://img.shields.io/badge/MY_PORTFOLIO-Visit_Website-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a><a href="https://github.com/yousehusseankamil-cloud">
 <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a><br /><br />
+</a><br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=yousehusseankamil-cloud&style=for-the-badge&color=00C7B7&label=PROFILE+VIEWS"/></div>---
 
 👨‍💻 About Me
 
-<div align="center"><img align="right" width="180" src="https://media.giphy.com/media/DGsDLr9nyz2LkVgKFs/giphy.gif" alt="Gojo Satoru"/></div>Hey! I'm DEV_HANZORYU 👋
+<div align="center"><img align="right" width="190" src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Coding Animation"/></div>Hey! I'm DEV_HANZORYU 👋
 
-I'm a developer interested in software development, application building, and exploring new technologies.
+I'm a developer passionate about software development, application building, and exploring new technologies.
 
-I enjoy turning ideas into practical projects, experimenting with different concepts, and continuously improving my skills.
+I enjoy transforming creative ideas into practical applications, experimenting with new concepts, and continuously improving my skills.
 
 - 💻 Interested in software and application development.
 - 🚀 Building personal projects and exploring new ideas.
@@ -30,13 +30,13 @@ I enjoy turning ideas into practical projects, experimenting with different conc
 
 ⚔️ Anime Universe
 
-<div align="center"><img src="https://media.giphy.com/media/DGsDLr9nyz2LkVgKFs/giphy.gif" width="80%" alt="Gojo Satoru Anime GIF"/>"Throughout Heaven and Earth, I Alone Am the Honored One."
+<div align="center"><img src="https://media.giphy.com/media/DGsDLr9nyz2LkVgKFs/giphy.gif" width="85%" alt="Gojo Satoru Anime"/>GOJO SATORU
 
-JUJUTSU KAISEN | GOJO SATORU
+JUJUTSU KAISEN
 
-<br />Anime • Gaming • Technology • Creativity
+Throughout Heaven and Earth, I Alone Am the Honored One.
 
-</div>---
+<br/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=00D9FF&center=true&vCenter=true&width=500&lines=Anime+%7C+Gaming;Technology+%7C+Creativity;Stay+Focused.+Keep+Evolving." alt="Anime Typing"/></div>---
 
 🛠️ Skills & Technologies
 
@@ -69,7 +69,7 @@ JUJUTSU KAISEN | GOJO SATORU
 
 📊 GitHub Statistics
 
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=yousehusseankamil-cloud&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yousehusseankamil-cloud&layout=compact&theme=tokyonight&hide_border=true"/><br /><br />
+<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=yousehusseankamil-cloud&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yousehusseankamil-cloud&layout=compact&theme=tokyonight&hide_border=true"/><br/><br/>
 
 <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=yousehusseankamil-cloud&theme=tokyonight&hide_border=true"/></div>---
 
@@ -77,7 +77,7 @@ JUJUTSU KAISEN | GOJO SATORU
 
 <div align="center"><img width="95" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Face%20with%20Spiral%20Eyes.png"/><img width="95" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Relieved%20Face.png"/><img width="95" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Astonished%20Face.png"/>ERROR → DEBUG → SUCCESS → REPEAT
 
-</div>---
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=00D9FF&center=true&vCenter=true&width=450&lines=One+Bug+At+A+Time;One+Step+Closer+To+Success." alt="Coding Motivation"/></div>---
 
 🌐 Let's Connect
 
@@ -85,9 +85,9 @@ JUJUTSU KAISEN | GOJO SATORU
 <img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a><a href="https://github.com/yousehusseankamil-cloud">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a><br /><br />
+</a><br/><br/>
 
-Thanks for visiting my profile!
+Thanks for visiting my profile! 👋
 
 Keep Creating. Keep Exploring. Keep Evolving.
 
